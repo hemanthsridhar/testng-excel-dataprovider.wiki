@@ -8,11 +8,11 @@ hello,hi,bye
 ```
 
 ```java
-    @DataProvider
-    public Iterator<Object[]> csvDataRead() throws Exception {
-        String path = "src/test/resources/random_comma_seperated_value.csv");
-        return new CSVLibrary().parseCSVData(path);
-    }
+@DataProvider
+public Iterator<Object[]> csvDataRead() throws Exception {
+  String path = "src/test/resources/random_comma_seperated_value.csv");
+  return new CSVLibrary().parseCSVData(path);
+}
 ```
 
 
