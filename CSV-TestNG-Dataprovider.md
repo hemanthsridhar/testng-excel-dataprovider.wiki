@@ -15,6 +15,16 @@ public Iterator<Object[]> csvDataRead() throws Exception {
 }
 ```
 
+```java
+@Test(dataProvider = "csvDataRead", dataProviderClass = ExtDataProvider.class)
+public void csvRead(String param1, String param2, String param3) {
+  System.out.print(param1 + ",");
+  System.out.print(param2 + ",");
+  System.out.print(param3);
+  System.out.println();
+}
+```
+
 
 
 **IMPORTANT NOTE :** The read operation starts from the second row so that we can name each column.
