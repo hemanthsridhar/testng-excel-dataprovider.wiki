@@ -1,5 +1,5 @@
 ## CSV TestNG Dataprovider
-Assuming that the CSV is defined as below with name random_comma_seperated_value
+Assuming that the CSV is defined as below with name **random_comma_seperated_value.csv**
 ```csv
 param1 | param2 | param3
 hi,bye,hello
