@@ -1,5 +1,3 @@
-# Reading individual data from a workbook XLS Format
-
 ### 1.Using Column name and row number from default sheet (Sheet1)
 ```java
 ExcelLibrary excel = new ExcelLibrary("src/test/resources/workbook.xls");
