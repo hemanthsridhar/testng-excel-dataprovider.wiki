@@ -1,13 +1,15 @@
 ## XLSX Excelworkbook with default sheet
 
-Assuming that we have two columns in the 
+Assuming that we have 2 columns in the 
+
 excelworkbook name **workbookName.xlsx**
+
 and with default sheet name (**Sheet1**)
 
 ```java
 @DataProvider
 public Object[][] excelSheetDataRead() throws Exception {
- String path = getPathOfTheFile("workbookName.xlsx");
+ String path = "src/test/resources/workbookName.xlsx";
  return new ExcelLibrary(path).readFromExcelDataForTestNGDataProvider();
 }
 ```
