@@ -1,0 +1,25 @@
+## Reading individual data from a workbook
+
+### Using Column name and row number from default sheet (Sheet1)
+```java
+ExcelLibrary excel = new ExcelLibrary("src/test/resources/workbook.xlsx");
+excel.xlsxReadCell("columnName", 2);
+```
+
+### Using Column number and row number from default sheet (Sheet1)
+```java
+ExcelLibrary excel = new ExcelLibrary("src/test/resources/workbook.xlsx");
+excel.xlsxReadCell(3, 1);
+```
+
+### Using Column name and row number from custom sheet name
+```java
+ExcelLibrary excel = new ExcelLibrary("src/test/resources/workbook.xlsx", "sheetName");
+excel.xlsxReadCell("columnName", 2);
+```
+
+### Using Column number and row number from custom sheet name
+```java
+ExcelLibrary excel = new ExcelLibrary("src/test/resources/workbook.xlsx", "sheetName");
+excel.xlsxReadCell(3, 1);
+```
