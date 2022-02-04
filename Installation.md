@@ -3,11 +3,11 @@
 <dependency>
   <groupId>com.github.hemanthsridhar</groupId>
   <artifactId>testng-ext-dataprovider</artifactId>
-  <version>1.0</version>
+  <version>12.1.2</version>
 </dependency>
 ```
 
 ## Gradle
 ```groovy 
-implementation 'com.github.hemanthsridhar:testng-ext-dataprovider:1.0'
+implementation 'com.github.hemanthsridhar:testng-ext-dataprovider:12.1.2'
 ```
