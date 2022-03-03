@@ -9,7 +9,11 @@ and with sheet name (**custom_sheet_name**)
 ```java
 @DataProvider
 public Object[][] excelSheetDataRead() throws Exception {
-    ExtUtils ext = new ExcelUtils("src/test/resources/workbookName.xls","custom_sheet_name");
+    ExtUtils ext = new ExcelUtils("src/test/resources/workbookName.xls");
+    /*
+      Using custom_sheet_name
+      ExtUtils ext = new ExcelUtils("src/test/resources/workbookName.xls","custom_sheet_name");
+     */
     return ext.parseData();
 }
 ```
