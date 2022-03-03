@@ -1,4 +1,4 @@
-## XLS Excelworkbook with custom sheet name
+## XLSX Excelworkbook with custom sheet name
 
 Assuming that we have 4 columns in the 
 
