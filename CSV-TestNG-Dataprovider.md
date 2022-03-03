@@ -11,7 +11,7 @@ hello,hi,bye
 @DataProvider(parallel=true)
 public Object[][] csvDataRead() throws Exception {
   String path = "src/test/resources/random_comma_seperated_value.csv";
-  ExtUtils ext = new CSVUtils("src/test/resources/random_comma_seperated_value.csv");
+  ExtUtils ext = new CSVUtils(path);
   return ext.parseData();
 }
 ```
@@ -22,7 +22,7 @@ public Object[][] csvDataRead() throws Exception {
 @DataProvider(parallel=true)
 public Object[][] csvDataRead() throws Exception {
   String path = "src/test/resources/random_comma_seperated_value.csv";
-  ExtUtils ext = new CSVUtils("src/test/resources/random_comma_seperated_value.csv", true);
+  ExtUtils ext = new CSVUtils(path, true);
   return ext.parseData();
 }
 ```
