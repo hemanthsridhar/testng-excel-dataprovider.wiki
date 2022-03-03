@@ -10,8 +10,20 @@ hello,hi,bye
 ```java
 @DataProvider(parallel=true)
 public Object[][] csvDataRead() throws Exception {
-  String path = "src/test/resources/random_comma_seperated_value.csv");
-  return new CSVLibrary().parseCSVData(path);
+  String path = "src/test/resources/random_comma_seperated_value.csv";
+  ExtUtils ext = new CSVUtils("src/test/resources/random_comma_seperated_value.csv");
+  return ext.parseData();
+}
+```
+
+**If it has column names, we need to skip the first row read.**
+
+```java
+@DataProvider(parallel=true)
+public Object[][] csvDataRead() throws Exception {
+  String path = "src/test/resources/random_comma_seperated_value.csv";
+  ExtUtils ext = new CSVUtils("src/test/resources/random_comma_seperated_value.csv", true);
+  return ext.parseData();
 }
 ```
 
@@ -24,7 +36,3 @@ public void csvRead(String param1, String param2, String param3) {
   System.out.println();
 }
 ```
-
-
-
-**IMPORTANT NOTE :** The read operation starts from the second row so that we can name each column.
